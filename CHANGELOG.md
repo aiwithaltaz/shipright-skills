@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Taste profile (opt-in): new "Apps and dashboards" section. One motion curve for size and position changes, panels that resize to fit, 3-step dark surfaces, one rare accent, monospace numbers, pill nav, honest live data. Taken from Altaz's saved dashboard posts and the SocialGhost type picker he approved. No other rule changed.
+
 ## 1.7.1 - 2026-10-23 (released)
 
 - Returns to version F as the base of the skill. 1.6 method plus the phone-app kit with three style packs, word limits and clarity rules.

@@ -35,6 +35,23 @@ The older note at the pack root keeps the historical spacing line. This file is 
 - Errors on blur or submit, never while typing. An error does not push its neighbor.
 - Motion: line masks, 24px fade-up, 70ms stagger, cubic-bezier(.22, 1, .36, 1). Visible with no JavaScript. Off under reduced motion. Scope every class.
 
+## Apps and dashboards
+
+Use this for signed-in apps and dashboards. Public pages keep the motion line above. Taken from his saved dashboard posts and the SocialGhost type picker he approved.
+
+- One motion rule. Anything that changes size or position uses cubic-bezier(.32, .72, 0, 1) at 550ms. The active tab highlight, the panel around it and its header move together, with the same curve and time. Never linear.
+- A panel that holds groups resizes to fit the open group. It does not stay at its biggest size.
+- Content swaps fade with a 3px blur in 200ms. New items rise 12px with a 30ms stagger. Nothing snaps.
+- Toggles, checks and the nav pill may overshoot a little: cubic-bezier(.3, 1.25, .4, 1) at 500ms.
+- Reflow is part of the design. As the screen narrows, the side panel folds to an icon rail, then to a floating bottom pill on phones. Widths animate.
+- Dark mode is 3 surface steps (page, panel, card), each a little lighter. Hairline borders. No card shadows in dark.
+- One accent at most, used rarely: the hero number, the active nav or a chart line. Status colors keep their meaning.
+- Numbers use a monospace face so they line up.
+- Pills: pill nav with a sliding highlight, status tags with a dot.
+- Open with a greeting and one sentence that sums up the day in counts.
+- Charts mark where the product or its AI acted. Hover reads the day.
+- Live work is real: real progress and real counts. No "live" label the backend cannot back up.
+
 ## Removal test
 
 In order. One bad answer and it goes: does it repeat, does it have a job right now, is it real, is it this phase, is it this audience, does it fight the main action.
