@@ -51,6 +51,7 @@ Use this for signed-in apps and dashboards. Public pages keep the motion line ab
 - Open with a greeting and one sentence that sums up the day in counts.
 - Charts mark where the product or its AI acted. Hover reads the day.
 - Live work is real: real progress and real counts. No "live" label the backend cannot back up.
+- Scrollbars stay hidden until the pointer is anywhere over the scrolling area. Then a thin thumb floats on the right edge, with no track and no box, and it never takes space or shifts the content.
 
 ## Removal test
 
